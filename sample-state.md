@@ -1,4 +1,4 @@
-`{
+{
   entities: {
     restaurants: {
       1: {
@@ -71,4 +71,4 @@
     id: 14,
     email: "seamless_user@seamless.com",
   }
-}`
+}
