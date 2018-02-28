@@ -28,7 +28,7 @@
     * Total Amounts
     * Delete Order Button
 
-# Menu Item
+# Menu Item Popup
 * Item Info Header
   * Quantity Toggle Container
     * Quantity Toggle
