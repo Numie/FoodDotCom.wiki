@@ -1,41 +1,41 @@
 App
 * Header
   * Address Search Container
-* * * Address Search Form
+    * Address Search Form
 * Main (All other Components rendered here)
 * Footer
 
 Restaurant Search Results Page
 * Left Results Filter Bar Container
-* * Results Filter Bar
+  * Results Filter Bar
 * Main Search Results Listings
-* * Restaurant List Item
+  * Restaurant List Item
 
 Restaurant Menu Page
 * Left Profile
-* * Restaurant Info Header
-* * Menu
-* * * Menu Section
-* * * * Menu Item
+  * Restaurant Info Header
+  * Menu
+    * Menu Section
+      * Menu Item
 * Right Order Container
-* * Order List
-* * * Delete Item Button
-* * * Order Item
-* * * Total Amounts
-* * * Delete Order Button
+  * Order List
+    * Delete Item Button
+    * Order Item
+    * Total Amounts
+    * Delete Order Button
 
 Restaurant Item Popup
 * Item Info Header
-* * Quantity Toggle Container
-* * * Quantity Toggle
+  * Quantity Toggle Container
+    * Quantity Toggle
 * Item Option Section Container
-* * Item Option Section
-* * * Item Option
+  * Item Option Section
+    * Item Option
 * Special Instructions Container
-* * Special Instructions Box
+  * Special Instructions Box
 * Add to Order Button
 
 Checkout Page
 * Checkout Info Container
-* * Checkout Info
+  * Checkout Info
 * Checkout Button
