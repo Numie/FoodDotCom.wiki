@@ -5,13 +5,13 @@
 * Main (All other Components rendered here)
 * Footer
 
-Restaurant Search Results Page
+# Restaurant Search Results Page
 * Left Results Filter Bar Container
   * Results Filter Bar
 * Main Search Results Listings
   * Restaurant List Item
 
-Restaurant Menu Page
+# Restaurant Menu Page
 * Left Profile
   * Restaurant Info Header
   * Menu
@@ -24,7 +24,7 @@ Restaurant Menu Page
     * Total Amounts
     * Delete Order Button
 
-Restaurant Item Popup
+# Restaurant Item Popup
 * Item Info Header
   * Quantity Toggle Container
     * Quantity Toggle
@@ -35,7 +35,7 @@ Restaurant Item Popup
   * Special Instructions Box
 * Add to Order Button
 
-Checkout Page
+# Checkout Page
 * Checkout Info Container
   * Checkout Info
 * Checkout Button
