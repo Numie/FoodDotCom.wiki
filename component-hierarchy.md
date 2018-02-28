@@ -9,13 +9,13 @@
 * Session Form Container
   * Session Form
 
-# Restaurant Search Results Page
+# Restaurant Index (Search Results Page)
 * Left Results Filter Bar Container
   * Results Filter Bar
 * Main Search Results Listings
   * Restaurant List Item
 
-# Restaurant Menu Page
+# Restaurant Show (Menu Page)
 * Left Profile
   * Restaurant Info Header
   * Menu
@@ -28,7 +28,7 @@
     * Total Amounts
     * Delete Order Button
 
-# Restaurant Item Popup
+# Menu Item
 * Item Info Header
   * Quantity Toggle Container
     * Quantity Toggle
