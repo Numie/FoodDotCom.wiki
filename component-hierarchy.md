@@ -5,6 +5,10 @@
 * Main (All other Components rendered here)
 * Footer
 
+# Session
+* Session Form Container
+  * Session Form
+
 # Restaurant Search Results Page
 * Left Results Filter Bar Container
   * Results Filter Bar
