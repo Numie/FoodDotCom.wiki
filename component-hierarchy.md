@@ -21,6 +21,10 @@
   * Menu
     * Menu Section
       * Menu Item
+  * Restaurant Info Footer
+  * Review List
+    * Review
+
 * Right Order Container
   * Order List
     * Delete Item Button
