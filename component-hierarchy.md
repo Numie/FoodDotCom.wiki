@@ -1,6 +1,6 @@
 App
 * Header
-* * Address Search Container
+  * Address Search Container
 * * * Address Search Form
 * Main (All other Components rendered here)
 * Footer
