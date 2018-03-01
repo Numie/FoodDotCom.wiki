@@ -161,11 +161,15 @@
         }
     },
     ui: {
-        loading: true / false
+        loading: true / false,
+        modal: sign in/sign up,
+        modal: menu item popup
     },
     errors: {
-        login: ["Incorrect username/password combination"],
-        menuItem: ["Must select at least one option"],
+        signup: ["First name cannot be blank!", "Last na ecannot be blank", "Email cannot be blank!", "Password cannot be blank!", "Email already exists!", "Email must be formatted like name@example.com", "Password must be at least 6 characters"],
+        login: ["Email cannot be blank!", "Password cannot be blank!", "Incorrect username/password combination"],
+        menuItem: ["Minimum quantity is 1", "Must select at least one option"],
+        order: ["Order cannot be blank!"]
     },
     session: {
         id: 14,
