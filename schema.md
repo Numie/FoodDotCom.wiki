@@ -23,9 +23,10 @@
 | phone | string | not null
 | img_url | string | not null
 | cuisine | string | not null
-| rating | float | not null
+| num_ratings | integer | not null, default: 0
+| sum_ratings | integer | not null, default: 0
 | delivery_minimum | float | not null
-| delivery_fee | float | not null
+| delivery_fee | float | not null, default: 0
 | open_time | time | not null
 | close_time | time | not null
 | created_at | datetime | not null
@@ -65,7 +66,7 @@
 | item_id | integer | not null, indexed, foreign_key
 | name | string | not null
 | description | string |
-| required | boolean | inclusion in [true, false]
+| required | boolean | inclusion in [true, false], default: false
 | min_allowed | integer | not null
 | max_allowed | integer | not null
 | created_at | datetime | not null
@@ -80,7 +81,7 @@
 | item_option_section_id | integer | not null, foreign_key
 | name | string | not null
 | description | string |
-| price | float |
+| price | float | not null, default: 0
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
@@ -94,7 +95,7 @@
 | subtotal | float | not null
 | tax | float | not null
 | tip | float |
-| delivery fee | float |
+| delivery fee | float | not null, default: 0
 | total | float | not null
 | special_instructions | string |
 | created_at | datetime | not null
