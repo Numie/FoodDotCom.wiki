@@ -39,7 +39,7 @@
 | id | integer | primary key, not null
 | restaurant_id | integer | not null, indexed, foreign_key
 | name | string | not null
-| description | string |
+| description | text |
 | open_time | time | not null
 | close_time | time | not null
 | created_at | datetime | not null
@@ -53,7 +53,7 @@
 | restaurant_id | integer | not null, indexed, foreign_key
 | menu_section_id | integer | not null, foreign_key
 | name | string | not null
-| description | string |
+| description | text |
 | price | float | not null
 | created_at | datetime | not null
 | updated_at | datetime | not null
@@ -65,7 +65,7 @@
 | id | integer | primary key, not null
 | item_id | integer | not null, indexed, foreign_key
 | name | string | not null
-| description | string |
+| description | text |
 | required | boolean | inclusion in [true, false], default: false
 | min_allowed | integer | not null
 | max_allowed | integer | not null
@@ -80,7 +80,7 @@
 | item_id | integer | not null, indexed, foreign_key
 | item_option_section_id | integer | not null, foreign_key
 | name | string | not null
-| description | string |
+| description | text |
 | price | float | not null, default: 0
 | created_at | datetime | not null
 | updated_at | datetime | not null
@@ -97,7 +97,7 @@
 | tip | float |
 | delivery fee | float | not null, default: 0
 | total | float | not null
-| special_instructions | string |
+| special_instructions | text |
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
@@ -109,7 +109,7 @@
 | order_id | integer | not null, indexed, foreign_key
 | item_id | integer | not null, indexed, foreign_key
 | quantity | integer | not null
-| item_instructions | string |
+| item_instructions | text |
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
@@ -121,6 +121,6 @@
 | user_id | integer | not null, indexed, foreign_key
 | restaurant_id | integer | not null, indexed, foreign_key
 | rating | integer | not null
-| review | string | not null
+| review | text | not null
 | created_at | datetime | not null
 | updated_at | datetime | not null
