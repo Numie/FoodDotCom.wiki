@@ -12,8 +12,8 @@
                 rating: 4,
                 delivery_minimum: 12,
                 delivery_fee: 0,
-                open_time: 11am,
-                close_time: 11pm
+                open_time: 11:00,
+                close_time: 23:00
             },
             2: {
                 id: 2,
@@ -25,8 +25,8 @@
                 rating: 4,
                 delivery_minimum: 10,
                 delivery_fee: 0,
-                open_time: 11am,
-                close_time: 11pm
+                open_time: 11:00,
+                close_time: 23:00
             },
             3: {
                 id: 3,
@@ -38,8 +38,8 @@
                 rating: 4,
                 delivery_minimum: 15,
                 delivery_fee: 2.99,
-                open_time: 11am,
-                close_time: 11pm
+                open_time: 11:00,
+                close_time: 23:00
             }
         },
         menu_sections: {
@@ -47,8 +47,8 @@
                 id: 1,
                 restaurant_id: 1,
                 name: lunch_specials,
-                open_time: 11am,
-                close_time: 2pm
+                open_time: 11:00,
+                close_time: 14:00
             }
         }
         menu_items {
