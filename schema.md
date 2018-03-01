@@ -1,6 +1,6 @@
 # Database Schema
 
-## Users
+## users
 
 | Column Name | Data Type | Details
 | ----------------- | -----|-
@@ -13,7 +13,7 @@
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
-## Restaurants
+## restaurants
 
 | Column Name | Data Type | Details
 | ----------------- | -----|-
@@ -31,12 +31,12 @@
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
-## Menu Sections
+## menu_sections
 
 | Column Name | Data Type | Details
 | ----------------- | -----|-
 | id | integer | primary key, not null
-| restaurant_id | integer | not null, indexed
+| restaurant_id | integer | not null, indexed, foreign_key
 | name | string | not null
 | description | string |
 | open_time | time | not null
@@ -44,25 +44,25 @@
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
-## Menu Items
+## menu_items
 
 | Column Name | Data Type | Details
 | ----------------- | -----|-
 | id | integer | primary key, not null
-| restaurant_id | integer | not null, indexed
-| menu_section_id | integer | not null
+| restaurant_id | integer | not null, indexed, foreign_key
+| menu_section_id | integer | not null, foreign_key
 | name | string | not null
 | description | string |
 | price | float | not null
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
-## Item Option Sections 
+## item_option_sections 
 
 | Column Name | Data Type | Details
 | ----------------- | -----|-
 | id | integer | primary key, not null
-| item_id | integer | not null, indexed
+| item_id | integer | not null, indexed, foreign_key
 | name | string | not null
 | description | string |
 | required | boolean | inclusion in [true, false]
@@ -71,17 +71,40 @@
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
-## Item Options 
+## item_options 
 
 | Column Name | Data Type | Details
 | ----------------- | -----|-
 | id | integer | primary key, not null
-| item_id | integer | not null, indexed
-| item_option_section_id | integer | not null
+| item_id | integer | not null, indexed, foreign_key
+| item_option_section_id | integer | not null, foreign_key
 | name | string | not null
 | description | string |
 | price | float |
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
+## orders 
 
+| Column Name | Data Type | Details
+| ----------------- | -----|-
+| id | integer | primary key, not null
+| user_id | integer | not null, indexed, foreign_key
+| restaurant_id | integer | not null, indexed, foreign_key
+| subtotal | float | not null
+| tax | float | not null
+| tip | float |
+| delivery fee | float |
+| total | float | not null
+| created_at | datetime | not null
+| updated_at | datetime | not null
+
+## order_items (join table)
+
+| Column Name | Data Type | Details
+| ----------------- | -----|-
+| id | integer | primary key, not null
+| order_id | integer | not null, indexed, foreign_key
+| item_id | integer | not null, indexed, foreign_key
+| created_at | datetime | not null
+| updated_at | datetime | not null
