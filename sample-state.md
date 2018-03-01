@@ -5,62 +5,128 @@
             1: {
                 id: 1,
                 name: "Dig Inn - 275 Madison",
-                img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
                 address: 275 Madison Ave,
-                phone_number: 6469271480
+                phone_number: 6469271480,
+                img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
+                cuisine: American,
                 rating: 4,
                 delivery_minimum: 12,
-                delivery_fee: 0
+                delivery_fee: 0,
+                open_time: 11am,
+                close_time: 11pm
             },
             2: {
-                id: 1,
+                id: 2,
                 name: "Just Salad (37th St)",
-                img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
                 address: 134 W 37 th St,
-                phone_number: 9179990713
+                phone_number: 9179990713,
+                img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
+                cuisine: American,
                 rating: 4,
                 delivery_minimum: 10,
-                delivery_fee: 0
+                delivery_fee: 0,
+                open_time: 11am,
+                close_time: 11pm
             },
             3: {
-                id: 1,
+                id: 3,
                 name: "Chopt Creative Salad Co.",
-                img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
                 address: 350 Fifth Ave,
-                phone_number: 9292731656
+                phone_number: 9292731656,
+                img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
+                cuisine: American
                 rating: 4,
                 delivery_minimum: 15,
-                delivery_fee: 2.99
+                delivery_fee: 2.99,
+                open_time: 11am,
+                close_time: 11pm
             }
         },
-        menu - items {
+        menu_sections: {
             1: {
+                id: 1,
+                restaurant_id: 1,
+                name: lunch_specials,
+                open_time: 11am,
+                close_time: 2pm
+            }
+        }
+        menu_items {
+            1: {
+                id: 1,
+                restaurant_id: 1,
+                menu_section_id: 1,
                 name: 'Charred Chicken',
                 description: 'Charred chicken marinated with lemon, fennel seeds and mustard seeds.',
                 price: 12.54
             },
             2: {
+                id: 2,
+                restaurant_id: 1,
+                menu_section_id: 1,
                 name: 'Happy Valley Meatballs',
                 description: 'Local beef and chicken meatball w/ dried apricot and tomato chutney. Gluten-free, contains egg. Now comes w/ 3 meatballs. Add an extra one for $1.06. Includes choice of grains or greens, and 2 sides.',
                 price: 12.54
             },
             3: {
+                id: 3,
+                restaurant_id: 1,
+                menu_section_id: 1,
                 name: 'Wild Alaskan Salmon',
                 description: 'Wild Alaskan Salmon, lemon thyme, tarragon mustard.',
                 price: 14.65
             }
         },
+        item_option_sections {
+            1: {
+                id: 1,
+                item_id: 1,
+                name: 'choose your dressing',
+                descripion: 'must choose 1',
+                required: true,
+                min_allowed: 1,
+                max_allowed: 1
+            }
+        }
+        item_options {
+            1: {
+                id: 1,
+                item_id: 1,
+                item_option_section_id: 1,
+                name: italian
+            },
+            2: {
+                id: 2,
+                item_id: 1,
+                item_option_section_id: 1,
+                name: special dressing,
+                price: 1.50
+            },
+            3: {
+                id: 3,
+                item_id: 1,
+                item_option_section_id: 1,
+                name: none
+            }
+        }
+        order {
+            1: {
+                id: 1,
+                user_id: 1,
+                restaurant_id: 1,
+                subtotal: 14.50,
+                tax: 1.37,
+                total: 15.87
+                special_instructions: 'Press buzzer twice.'
+            }
+        }
         order_items: {
             1: {
-                name: 'Charred Chicken',
-                description: '',
+                id: 1,
+                order_id: 1,
+                item_id: 1,
                 quantity: 1,
-                price: 12.54,
-                options: {
-                    base: 'brown rice',
-                    side: 'sauteed broccoli'
-                },
-                special_instructions: 'Press buzzer twice.'
+                item_instructions: 'Add extra pickles.'
             }
         }
     },
