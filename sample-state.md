@@ -128,6 +128,36 @@
                 quantity: 1,
                 item_instructions: 'Add extra pickles.'
             }
+        },
+        users: {
+          1: {
+              id: 1,
+              first_name: 'John',
+              last_name: 'Lennon',
+              email: 'man@onaflamingpie.com'
+          },
+          2: {
+              id: 2,
+              first_name: 'Paul',
+              last_name: 'McCartney',
+              email: 'walrus@mysterytour.com'
+          }
+        },
+        reviews: {
+          1: {
+              id: 1,
+              user_id: 1,
+              restaurant_id: 1,
+              rating: 4,
+              review: 'Liked it a lot!'
+          },
+          2: {
+              id: 2,
+              user_id: 2,
+              restaurant_id: 1,
+              rating: 1,
+              review: 'Food came late.'
+          }
         }
     },
     ui: {
