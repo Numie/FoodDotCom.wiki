@@ -96,6 +96,7 @@
 | tip | float |
 | delivery fee | float |
 | total | float | not null
+| special_instructions | string |
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
@@ -106,5 +107,7 @@
 | id | integer | primary key, not null
 | order_id | integer | not null, indexed, foreign_key
 | item_id | integer | not null, indexed, foreign_key
+| quantity | integer | not null
+| item_instructions | string |
 | created_at | datetime | not null
 | updated_at | datetime | not null
