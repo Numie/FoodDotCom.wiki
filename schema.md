@@ -111,3 +111,15 @@
 | item_instructions | string |
 | created_at | datetime | not null
 | updated_at | datetime | not null
+
+## reviews
+
+| Column Name | Data Type | Details
+| ----------------- | -----|-
+| id | integer | primary key, not null
+| user_id | integer | not null, indexed, foreign_key
+| restaurant_id | integer | not null, indexed, foreign_key
+| rating | integer | not null
+| review | string | not null
+| created_at | datetime | not null
+| updated_at | datetime | not null
