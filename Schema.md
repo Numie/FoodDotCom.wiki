@@ -21,12 +21,12 @@
 | phone | string | not null
 | img_url | string | not null
 | cuisine | string | not null
-| num_ratings | integer | not null, default: 0
-| sum_ratings | integer | not null, default: 0
 | delivery_minimum | float | not null
 | delivery_fee | float | not null, default: 0
 | open_time | time | not null
 | close_time | time | not null
+| latitude | float | not null
+| longitude | float | not null
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
@@ -99,7 +99,7 @@
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
-## order_items (join table)
+## order_items
 
 | Column Name | Data Type | Details
 | ----------------- | -----|-
@@ -110,6 +110,17 @@
 | item_instructions | text |
 | created_at | datetime | not null
 | updated_at | datetime | not null
+
+## order_options
+
+| Column Name | Data Type | Details
+| ----------------- | -----|-
+| id | integer | primary key, not null
+| order_item_id | integer | not null, indexed, foreign_key
+| option_id | integer | not null, indexed, foreign_key
+| created_at | datetime | not null
+| updated_at | datetime | not null
+
 
 ## reviews
 
