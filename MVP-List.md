@@ -13,9 +13,9 @@
 * Show page that includes restaurant info
 
 ### **5. Menus**
-* Sections that open/close at given times
-* Menu items with optional instructions
-* Options that adhere to various rules and may add an additional price
+* Menu items
+* Quantity toggle
+* Optional instructions
 
 ### **6. Orders**
 * Order creation
@@ -28,13 +28,18 @@
 
 # **Bonus**
 
-### **8. Restaurant Search Filters**
+### **8. Menu Item Options**
+* Options sections
+* Mandatory options
+* Optional options
+
+### **9. Restaurant Search Filters**
 * Restaurant searches filtered by:
   * Deliver/Pickup options
   * Rating
   * Price
 
-### **9. User Profiles**
+### **10. User Profiles**
 * User show page
 * Name, email and password editing
 * Order history
