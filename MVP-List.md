@@ -26,7 +26,7 @@
 * Ratings
 * Review listings on restaurant show pages
 
-## **Bonus**
+# **Bonus**
 
 ### **8. Restaurant Search Filters**
 * Restaurant searches filtered by:
