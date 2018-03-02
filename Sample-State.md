@@ -13,7 +13,10 @@
                 delivery_minimum: 12,
                 delivery_fee: 0,
                 open_time: 11:00,
-                close_time: 23:00
+                close_time: 23:00,
+                menu_section_ids: [1, 66, 44],
+                menu_item_ids: [78, 90, 112],
+                review_ids: [78, 79, 80]
             },
             2: {
                 id: 2,
@@ -48,7 +51,8 @@
                 restaurant_id: 1,
                 name: lunch_specials,
                 open_time: 11:00,
-                close_time: 14:00
+                close_time: 14:00,
+                menu_item_ids: [11, 12, 13, 14]
             }
         }
         menu_items {
@@ -58,7 +62,9 @@
                 menu_section_id: 1,
                 name: 'Charred Chicken',
                 description: 'Charred chicken marinated with lemon, fennel seeds and mustard seeds.',
-                price: 12.54
+                price: 12.54,
+                item_option_section_ids: [9, 67, 70],
+                item_option_ids: [22, 24, 76]
             },
             2: {
                 id: 2,
@@ -85,7 +91,8 @@
                 descripion: 'must choose 1',
                 required: true,
                 min_allowed: 1,
-                max_allowed: 1
+                max_allowed: 1,
+                item_option_ids: [13, 47, 98]
             }
         }
         item_options {
@@ -117,7 +124,8 @@
                 subtotal: 14.50,
                 tax: 1.37,
                 total: 15.87
-                special_instructions: 'Press buzzer twice.'
+                special_instructions: 'Press buzzer twice.',
+                order_item_ids: [11, 15, 24, 56]
             }
         }
         order_items: {
@@ -126,7 +134,8 @@
                 order_id: 1,
                 item_id: 1,
                 quantity: 1,
-                item_instructions: 'Add extra pickles.'
+                item_instructions: 'Add extra pickles.',
+                order_item_option_ids: [33, 36, 51, 81]
             }
         },
         users: {
