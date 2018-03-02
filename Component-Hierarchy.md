@@ -19,8 +19,7 @@
 * Left Profile
   * Restaurant Info Header
   * Menu
-    * Menu Section
-      * Menu Item
+    * Menu Item
   * Restaurant Info Footer
   * Review List
     * Review
@@ -36,9 +35,6 @@
 * Item Info Header
   * Quantity Toggle Container
     * Quantity Toggle
-* Item Option Section Container
-  * Item Option Section
-    * Item Option
 * Special Instructions Container
   * Special Instructions Box
 * Add to Order Button
