@@ -22,7 +22,7 @@
 | img_url | string | not null
 | cuisine | string | not null
 | delivery_minimum | float | not null
-| delivery_fee | float | not null, default: 0
+| delivery_fee | float |
 | open_time | time | not null
 | close_time | time | not null
 | latitude | float | not null, indexed
@@ -52,7 +52,7 @@
 | subtotal | float | not null
 | tax | float | not null
 | tip | float |
-| delivery fee | float | not null, default: 0
+| delivery fee | float |
 | total | float | not null
 | special_instructions | text | length: {maximum: 100}
 | created_at | datetime | not null
