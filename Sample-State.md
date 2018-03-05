@@ -77,7 +77,7 @@
                 subtotal: 14.50,
                 tax: 1.37,
                 total: 15.87
-                special_instructions: 'Press buzzer twice.',
+                delivery_instructions: 'Press buzzer twice.',
                 order_item_ids: [11, 15, 24, 56]
             }
         }
@@ -124,7 +124,8 @@
     ui: {
         loading: true / false,
         modal: sign in/sign up,
-        modal: menu item popup
+        modal: menu item popup,
+        modal: rating/review popup
     },
     errors: {
         signup: ["First name cannot be blank!", "Last na ecannot be blank", "Email cannot be blank!", "Password cannot be blank!", "Email already exists!", "Email must be formatted like name@example.com", "Password must be at least 6 characters"],
