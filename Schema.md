@@ -54,7 +54,7 @@
 | tip | float |
 | delivery fee | float |
 | total | float | not null
-| special_instructions | text | length: {maximum: 100}
+| delivery_instructions | string |
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
@@ -66,7 +66,7 @@
 | order_id | integer | not null, indexed, foreign_key
 | item_id | integer | not null, indexed, foreign_key
 | quantity | integer | not null, numericality: {only_integer: true, greater_than: 0, less_than: 100}
-| item_instructions | text | length: {maximum: 100}
+| item_instructions | string |
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
@@ -78,6 +78,6 @@
 | user_id | integer | not null, indexed, foreign_key
 | restaurant_id | integer | not null, indexed, foreign_key
 | rating | integer | not null
-| review | text | not null, length: {maximum: 500}
+| review | text | length: {maximum: 2000}
 | created_at | datetime | not null
 | updated_at | datetime | not null
