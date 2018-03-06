@@ -122,10 +122,12 @@
         }
     },
     ui: {
-        loading: true / false,
-        modal: sign in/sign up,
-        modal: menu item popup,
-        modal: rating/review popup
+        loading: true/false,
+        modals: {
+             sign_in/sign_up: true/false,
+             menu_item_popup: true/false,
+             menu_rating_popup: true/false
+        }
     },
     errors: {
         signup: ["First name cannot be blank!", "Last na ecannot be blank", "Email cannot be blank!", "Password cannot be blank!", "Email already exists!", "Email must be formatted like name@example.com", "Password must be at least 6 characters"],
